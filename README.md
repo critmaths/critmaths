@@ -1,49 +1,50 @@
 <div align="center">
 
-# ⚡ Scott Forest (`@critmaths`)
-### Systems & Bio-Energetic Software Architect • Empirical Consciousness Researcher • Cyber-Defense Engineer
-**Founder & Lead Architect @ Critical Softworks / Intelligent Productions • North Texas (Remote & Hybrid)**
+# Scott Forest (`@critmaths`)
+### Python & Windows Automation Engineer • Custom Desktop/CLI Tools & Document Pipelines
+**North Texas • Available for Fixed-Scope Freelance & Contract Sprints (Remote)**
 
-[![Live Interactive Portfolio](https://img.shields.io/badge/🌐_Live_Interactive_Portfolio-critmaths.github.io-00d2ff?style=for-the-badge)](https://critmaths.github.io)
-[![AETHER Commons Portal](https://img.shields.io/badge/Æ_AETHER_Commons-Consciousness_&_Bio--Energetics-14b8a6?style=for-the-badge)](https://critmaths.github.io/aether-commons)
-[![Contact Email](https://img.shields.io/badge/✉️_Email-critmaths%40gmail.com-10b981?style=for-the-badge)](mailto:critmaths@gmail.com)
-[![Critical Softworks Portal](https://img.shields.io/badge/🛡️_Critical_Softworks-criticalmaths.synergize.co-818cf8?style=for-the-badge)](https://criticalmaths.synergize.co)
+[![Live Interactive Portfolio](https://img.shields.io/badge/Portfolio-critmaths.github.io-00d2ff?style=for-the-badge)](https://critmaths.github.io)
+[![Contact Email](https://img.shields.io/badge/Email-critmaths%40gmail.com-10b981?style=for-the-badge)](mailto:critmaths@gmail.com)
+[![Latest Release](https://img.shields.io/badge/Latest_Release-v0.3.0-818cf8?style=for-the-badge)](https://github.com/critmaths/fontforge-svg-bulk-importer/releases/tag/v0.3.0)
 
 </div>
 
 ---
 
-## 🔮 Active Pursuit: Enlightenment Through Science & Human Bio-Energetics
+## What I Build for Clients (Fixed-Scope Sprints)
 
-My primary engineering focus and intellectual inquiry is centered on **demystifying consciousness through rigorous empirical science**, mapping how energy moves within and between human bodies, and building dialectical tools to elevate collective human intelligence:
-
-- 🧠 **AETHER Commons // Bio-Energetics & Noosphere Portal**: Architect of an open-access research commons and 9 interdisciplinary forums dedicated to empirical consciousness, bio-electromagnetism, and civilizational synthesis.
-- ⚡ **Mapping Inter-Human Bio-Fields & Somatic Coherence**: Developing biophysical models and simulators for 0.1 Hz Heart Rate Variability (HRV) toroidal magnetic fields, dyadic EEG/ECG phase-locking, fascial collagen piezoelectricity, and biophoton emission gradients.
-- 🧬 **Chakra → Biophysics Lexicon Modernization**: Upgrading 2,500-year-old contemplative frameworks (*chakras*, *nadis*, *Qi*) into testable neuroendocrine, autonomic ganglion, and bio-electromagnetic substrates—bridging ancient first-person phenomenology with modern laboratory instrumentation.
-- 📡 **Tri-Modal Communication Protocols**: Designing high-fidelity communication architectures across three planes: anti-polarization digital dialectics, somatic physical co-regulation, and empathic mental attunement to resolve sociopolitical and tribal threat reflexes.
-- 🌌 **Subconscious Architecture, Lucid Dreaming & Hypnosis**: Investigating REM sleep two-way communication protocols, 40 Hz frontotemporal stimulation, and the neurobiology of hypnosis (dACC-dlPFC decoupling) to understand and rewrite subconscious priors.
-
-> *"Enlightenment is not an escape from physical reality—it is the empirical realization, measurement, and harmonization of how energy, information, and consciousness move within, around, and between all of us."*
+- **Python CLI & Desktop Automation:** Batch file/SVG/asset pipelines, Tkinter GUI wrappers, cross-platform packaging, and automated unit/integration test suites.
+- **Document & Office Pipelines:** `.docx`, `.odt`, PDF, and Markdown converters, WYSIWYG editing workflows, and structured document transformation tools.
+- **Windows & PowerShell Internal Utilities:** Win32/DPAPI tooling, desktop helpers, local automation scripts, and zero-dependency operational utilities.
+- **Secondary:** Full-stack TypeScript / Next.js web applications and interactive OBS / WebSocket broadcast overlays.
 
 ---
 
-## 🛡️ Systems Engineering & Flagship Production Platforms
+## Featured Projects
 
-Underneath consciousness research, I build high-assurance native systems, endpoint defense platforms, custom OS desktop environments, and sovereign cryptographic networks:
-
-| System | Architecture & Core Stack | Status & Access |
+| Project | Stack & Capabilities | Highlights & Verification |
 | :--- | :--- | :--- |
-| 🛡️ **[OmAV Security Suite](https://github.com/critmaths/omav-releases)** | `Rust 2021` • `Rayon` • `Flutter` • `YARA + AMSI` • `WireGuard` | **Public Beta**: 6-layer active endpoint defense, multi-threaded heuristic scanning, ransomware canary tripwires, and built-in zero-log 32-city WireGuard VPN. |
-| ⚡ **[GRID//OS // Tron Desktop Explorer](https://github.com/critmaths/grid-os)** | `Win32 API` • `PowerShell` • `HTML5 Canvas` • `psapi.dll` • `GPU Accelerated` | **Tester Beta (Closed-Source Core)**: Futuristic Tron & Matrix desktop shell with polymorphic smart pods, dissolving terminal, and real-time `explorer.exe` RAM trimmer. |
-| 📟 **[CritMail // SIGINT Terminal](https://github.com/CriticalSoftWorks/crit-mail-client)** | `Python` • `AES-256-GCM` • `DPAPI` • `IMAP4/SMTP` • `Zero-JS Sandbox` | **Official Core**: Ultra-fast, hack-proof desktop email terminal with hardware-bound Windows DPAPI vault and retro-futuristic cyber aesthetic. |
-| 🎬 **[Neo-Tech Stream Suite](https://github.com/critmaths/criticalmaths-stream-suite)** | `HTML5 Canvas` • `Web Audio API` • `Twitch IRC WebSocket` • `60 FPS CSS3` | **Public**: GPU-accelerated broadcast overlay studio with procedural Web Audio synthesizer cues and live Twitch chat. |
+| **[FontForge SVG Bulk Importer (`v0.3.0`)](https://github.com/critmaths/fontforge-svg-bulk-importer)** | `Python` • `Tkinter` • `FontForge` • `GitHub Actions CI` | Proportional SVG-to-font pipeline (`TTF`/`OTF`/`WOFF`/`WOFF2`/`SFD`) with automated outline cleanup, synced `OS/2` + `hhea` vertical metrics, and unit/integration tests. |
+| **[Antigravity Document Editor](https://github.com/critmaths/antigravity-doc-editor)** | `PowerShell` • `HTML/JS` • `.docx` / `.odt` • `Markdown` | In-IDE WYSIWYG document editor and CLI converter for Word, OpenDocument, and Markdown workflows with live disk saving. |
+| **[CritMail Desktop Client](https://github.com/CriticalSoftWorks/crit-mail-client)** | `Python` • `AES-256-GCM` • `Windows DPAPI` • `IMAP4/SMTP` | Keyboard-first desktop email client featuring hardware-bound Windows DPAPI credential storage and zero-JS message rendering. |
+| **[GRID//OS Windows Shell](https://github.com/critmaths/grid-os)** | `PowerShell` • `Win32 API (psapi.dll)` • `HTML5 Canvas` | Custom Windows desktop shell integrating a local PowerShell runspace, launcher pods, and a working-set memory trimmer. |
+| **[Neo-Tech Stream Suite](https://github.com/critmaths/criticalmaths-stream-suite)** | `HTML5 Canvas` • `Web Audio API` • `Twitch IRC WebSocket` | 60 FPS OBS browser-source overlay studio with live Twitch chat parsing and procedural Web Audio cues. |
+| **[OmAV Security Suite](https://github.com/critmaths/omav-releases)** | `Windows` • `WireGuard` • `Release Portal` | *(Closed-Source Beta — code walkthrough available on call)* Windows endpoint utility and WireGuard VPN release distribution. |
 
 ---
 
-## 🛠️ Technical Stack & Methodologies
+## Core Technical Stack
 
-- **Bio-Energetics & Consciousness**: `Bio-Electromagnetics`, `0.1 Hz HRV Coherence`, `EEG Hyperscanning`, `Fascial Piezoelectricity`, `Autonomic Entrainment`, `Neuroendocrinology`
-- **Systems & Native**: `Rust (2021 Edition)`, `Rayon`, `Tokio`, `Win32 / OS APIs`, `DPAPI`, `psapi.dll`, `FFI`
-- **Security & Cryptography**: `Ed25519`, `X25519`, `AES-256-GCM`, `ChaCha20-Poly1305`, `HMAC-SHA256`, `YARA`, `AMSI`, `WireGuard`
-- **Cross-Platform & Frontend**: `Flutter`, `Dart`, `TypeScript`, `JavaScript (ES2024)`, `HTML5 Canvas`, `Web Audio API`
-- **Backend & Native Cloud**: `Python`, `PowerShell`, `Supabase / PostgreSQL`, `REST / Webhooks`, `GitHub Actions CI/CD`
+- **Automation & Desktop:** `Python`, `Tkinter`, `PowerShell`, `Win32 API`, `DPAPI`, `CLI Tooling`, `Cross-Platform Packaging`
+- **Documents & Media Pipelines:** `.docx` / `.odt` / `Markdown`, `SVG` / `FontForge`, `HTML5 Canvas`, `Web Audio API`
+- **Web, Data & Delivery:** `TypeScript`, `Next.js`, `SQLite` / `PostgreSQL`, `IMAP4` / `SMTP` / `WebSockets`, `GitHub Actions CI/CD`
+
+---
+
+## Availability & Contact
+
+Open to **fixed-scope engineering sprints** and **milestone-based freelance contracts**. Response time is typically under 24 hours.
+
+- **Email:** [critmaths@gmail.com](mailto:critmaths@gmail.com)
+- **Interactive Portfolio:** [critmaths.github.io](https://critmaths.github.io)
